@@ -1,4 +1,4 @@
-# KindKonnect 
+# KindKonnect
 
 **Your social bridge between kindness and impact.**
 
@@ -25,7 +25,7 @@ In a world full of compassion, there exists a gap between those who **need help*
 
 ### Donations & Volunteering
 - Users can:
-  - Donate securely via **Razorpay or Stripe**.
+  - Support campaigns through recorded donation transactions (with **Razorpay / Stripe** gateway integration planned).
   - Apply to volunteer and help physically or virtually.
 
 ### NGO Dashboard
@@ -37,7 +37,6 @@ In a world full of compassion, there exists a gap between those who **need help*
 ### Security & Trust
 - Verified profiles
 - Role-based access to prevent misuse
-- All payments processed via trusted gateways
 
 ---
 
@@ -58,12 +57,10 @@ In a world full of compassion, there exists a gap between those who **need help*
 | **Backend**   | Node.js, Express.js |
 | **Auth**      | JWT (JSON Web Token) |
 | **Database**  | MongoDB Atlas, Mongoose |
-| **Payments**  | Razorpay / Stripe |
-| **Images**    | Cloudinary (optional) |
 
 ---
 
-## Screenshots 
+## Screenshots
 ![webapp](https://github.com/user-attachments/assets/5e2e121c-670a-4d9c-a755-06bf67a898d7)
 
 ![webapp](https://github.com/user-attachments/assets/d97ddadf-e4e0-4fed-af4f-51416f8ce82a)
@@ -79,15 +76,16 @@ git clone https://github.com/Mukulyadav13/KindKonnect.git
 cd frontend
 npm install
 
-cd backend
+# Navigate to the backend (copy backend/.env.example to backend/.env first)
+cd ../backend
 npm install
 npm run dev
 ```
-## Roadmap (Post Hackathon)
 
-- ✅ Campaign management
-- ✅ Razorpay/Stripe integration
-- ✅ Volunteer engagement
+## Planned / Future Enhancements
+
+- 🔲 Payment gateway integration (**Razorpay / Stripe**)
+- 🔲 Cloud media storage (**Cloudinary**) for campaign images
 - 🔲 Admin panel for reporting & verification
 - 🔲 Real-time chat between users and NGOs
 - 🔲 Mobile app support (React Native)
